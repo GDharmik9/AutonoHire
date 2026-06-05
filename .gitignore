@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+virtualenv/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Generated artifacts (Phase 1 output - 150+ MB, not for git)
+artifacts/
+
+# Generated output files (Phase 2 output)
+submission.csv
+
+# Log files
+*.log
+logs/
+
+# Debug / temporary files
+phase1_output.txt
+phase2_output.txt
+tmp_*.py
+
+# Large data files - exceeds GitHub 100 MB limit
+data/candidates.jsonl
